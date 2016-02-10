@@ -22,7 +22,7 @@ Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
 ###Laatija	Niko Tamminen
 
   * 10.2.2016 / V1.0
-  * Prosessi	Käyttöönotto prosessi
+  * Käyttöönotto prosessi
   
 	
 ### Käyttäjäroolit	Kuvataan käyttötapauksen käyttäjäroolit	Roolin oikeudet
