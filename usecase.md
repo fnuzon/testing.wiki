@@ -16,7 +16,7 @@ Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
 
 ## Kuva
 
-![](http://imgur.com/jpgPQ8f)
+![](http://i.imgur.com/jpgPQ8f.png)
 
 
 ###Laatija	Niko Tamminen
