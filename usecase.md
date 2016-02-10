@@ -27,9 +27,9 @@ Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
 	
 ### Käyttäjäroolit	Kuvataan käyttötapauksen käyttäjäroolit	Roolin oikeudet
 
-  * rooli 1	Käyttäjä	Käyttäää sovellusta
-  * rooli 2	Myyjä	        Myy tuotetta
-  * rooli 3	Hallinnoija	Seuraa sovelluksen toimintaa
+  * rooli 1	Käyttäjä    -	Käyttäää sovellusta
+  * rooli 2	Myyjä	-        Myy tuotetta
+  * rooli 3	Hallinnoija  -	Seuraa sovelluksen toimintaa
 
 ### Esitiedot/ehdot	
 
