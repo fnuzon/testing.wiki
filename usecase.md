@@ -42,8 +42,9 @@ Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
   * 1	Asiakas ostaa tuotteen kaupasta
   * 2	Paketin avaaminen kotona, QR-koodista sovelluksen lataaminen
   * 3	Rekisteröityminen sovellukseen
-  * 4	Tiedot tallentuu tietokantaan
-  * 5	Hallinnoija seuraa palvelimien toimintaa
+  * 4	Tutorial
+  * 5	Tiedot tallentuu tietokantaan
+  * 6	Hallinnoija seuraa palvelimien toimintaa
 
 ### Poikkeukset
  
