@@ -9,7 +9,7 @@ http://www.jhs-suositukset.fi/web/guest/jhs/recommendations/173
 Kiitokset alkuperäisen tekijöille!
 
 
-## KÄYTTÖTAPAUKSEN NIMI esim. Asiakastietojen muutos
+## Tuotteen osto ja käyttöönotto
 
 Yleiskuvaus	Kuvataan lyhyesti mikä on käyttötapauksen tarkoitus/ tehtävä. 
 Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
